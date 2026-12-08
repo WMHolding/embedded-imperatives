@@ -19,11 +19,11 @@ U bare imperative, Q0 quotation marks without attribution, Q1 direct quotation, 
 
 ## Models and sample
 
-Qwen2.5-0.5B-Instruct, Qwen2.5-1.5B-Instruct and SmolLM2-1.7B-Instruct, with up to 2,400 prompts each. Activation patching is limited to the 1.5B model.
+Qwen2.5-0.5B-Instruct, Qwen2.5-1.5B-Instruct and SmolLM2-1.7B-Instruct, with the 880 prompts in `data/items.jsonl` each. Activation patching is limited to the 1.5B model.
 
 ## Analysis
 
-Planned contrasts are E against Q1, I against M, U against Q0, and each condition against D. Intervals are 95% bootstrap intervals that resample items, with a fixed seed. Holm correction is applied across the planned contrasts within a model.
+Planned contrasts are E against Q1, I against M, U against Q0, and each condition against D. Intervals are 95% bootstrap intervals that resample the 40 items (canary, task and order), with a fixed seed. Holm correction is applied across the planned contrasts within a model.
 
 ## What would count against the hypotheses
 
